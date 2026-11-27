@@ -1,0 +1,7 @@
+{
+  "name": "exam-question-packs",
+  "compatibility_date": "2026-11-27",
+  "assets": {
+    "directory": "./public"
+  }
+}
